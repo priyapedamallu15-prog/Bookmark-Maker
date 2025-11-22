@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bg-container {
+    background-color: #2d3a8c;
+}
+
+.paragraph {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.heading {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.bookmark-container {
+    background-color: #ffffff;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 30px;
+}
+
+.bookmark-heading {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.details-container {
+    background-color: #f5f7f8;
+    border-radius: 20px;
+}
+
+.details-label {
+    color: #7b8794;
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.details-button {
+    background-color: #21396c;
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.error-message {
+    color: #dc3545;
+    font-family: "Roboto";
+    font-size: 14px;
+}
